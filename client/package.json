@@ -22,7 +22,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
     "eslint-plugin-svelte": "^3.24.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jsdom": "^31.0.0",
     "playwright": "^1.65.1",
     "svelte": "^5.57.3",
