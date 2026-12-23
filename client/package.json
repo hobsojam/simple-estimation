@@ -24,7 +24,7 @@
     "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.15.0",
     "jsdom": "^31.0.1",
-    "playwright": "^1.65.2",
+    "playwright": "^1.66.0",
     "svelte": "^5.60.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.1"
